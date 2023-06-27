@@ -4,7 +4,7 @@
 #include <WiFiManager.h>
 
 
-#define WIFI_SSID             "IoT Kit"
+#define WIFI_SSID             "Makesense_roboshop"
 #define WIFI_PASSWORD         "your_wifi_password"
 #define MQTT_HOST             "broker.hivemq.com"
 #define MQTT_PREFIX_TOPIC     "iotkit2010335954/mqtt" //ubah topic mqtt anda
