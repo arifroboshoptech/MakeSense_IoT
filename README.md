@@ -98,6 +98,7 @@ Each project requires WiFi and/or platform credentials to be set before uploadin
 - Default broker: `broker.hivemq.com` (public, no auth required)
 - Change `MQTT_PREFIX_TOPIC` or `MQTT_PREFIX` to a unique value to avoid topic collisions
 - Projects with WiFiManager (04-08) use a captive portal — connect to the AP and configure WiFi via browser
+- Set `AP_PASSWORD` (projects 04 & 07, at least 8 characters) and `ssid` / `password` (projects 09 & 10)
 
 ### 4. Select Board & Upload
 - **Tools > Board**: Select `ESP32 Dev Module` or `NodeMCU 1.0 (ESP-12E)` as appropriate
